@@ -1,3 +1,6 @@
 node_modules
 package-lock.json
 pakage.json
+.env
+.env.*
+!.env.example
