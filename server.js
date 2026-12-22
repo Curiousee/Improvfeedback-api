@@ -1,9 +1,9 @@
 
-const express = require('express');
-const dotenv = require('dotenv');
-const bodyParser = require('body-parser');
-const userRoutes = require('./routes/userRoutes');
-const mongoose = require('mongoose');
+import express from 'express';
+import dotenv from 'dotenv';
+import bodyParser from 'body-parser';
+import userRoutes from './routes/userRoutes.js';
+import mongoose from 'mongoose';
 const app = express();
 
 dotenv.config();
